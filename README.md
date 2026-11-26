@@ -1,2 +1,6 @@
 # climate_modeling_seminar_handson
 Material for the hands on session to access ClimateDT data for climate modelling seminar (9-10 December, 2026 Helsinki) participants in Finland.
+
+# Resources:
+- Climate DT user guide: [https://platform.destine.eu/services/documents-and-api/doc/?service_name=climate-dt-user-guide]()
+- Polytope examples repository: [https://github.com/destination-earth-digital-twins/polytope-examples]()
