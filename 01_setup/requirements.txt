@@ -1,0 +1,15 @@
+ipython
+polytope-client
+lxml
+ipykernel
+nbformat
+healpy
+cartopy
+conflator
+earthkit-data
+earthkit-regrid
+earthkit-plots
+earthkit-geo
+covjsonkit
+kaleido
+h3
