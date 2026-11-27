@@ -4,6 +4,7 @@ Material for the hands on session to access ClimateDT data for climate modelling
 # Resources
 - Climate DT user guide: <https://platform.destine.eu/services/documents-and-api/doc/?service_name=climate-dt-user-guide>
 - Polytope examples repository: <https://github.com/destination-earth-digital-twins/polytope-examples>
+- Authentication: <https://github.com/destination-earth-digital-twins/polytope-examples/blob/main/desp-authentication.py>
 
 ## Additional documentation
 - Polytope interface: <https://polytope.readthedocs.io/en/stable/>
