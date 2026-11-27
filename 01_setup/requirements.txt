@@ -1,15 +1,12 @@
 ipython
-polytope-client
+polytope-client==0.7.10
 lxml
 ipykernel
 nbformat
 healpy
 cartopy
 conflator
-earthkit-data
-earthkit-regrid
-earthkit-plots
-earthkit-geo
+earthkit==1.0.0
 covjsonkit
 kaleido
 h3

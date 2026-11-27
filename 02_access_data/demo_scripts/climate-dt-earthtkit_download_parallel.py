@@ -41,7 +41,7 @@ def make_request(date):
         "type": "fc",
         "param": "167",
         "levtype": "sfc",
-        "date": date,
+        "date": f"{date}",
         "time": "0000",
     }
 
@@ -78,7 +78,7 @@ with cf.ThreadPoolExecutor(max_workers=4) as executor:
 
     futures = [executor.submit(get_data, d) for d in dates]
 
-    handles = [f.result() for f in futures]
+handles = [f.result() for f in futures]
 
 print(f"Downloaded {len(handles)} fields")
 
