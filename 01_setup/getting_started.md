@@ -19,7 +19,8 @@ pip install -r requirements.txt
 ```
 ### 1.2 Authenticate with DESP
 ```shell
-python desp-authentication.py
+wget https://github.com/destination-earth-digital-twins/polytope-examples/blob/main/desp-authentication.py
+python3 desp-authentication.py
 ```
 #### The authentication token will be stored in:
 ```shell
