@@ -9,7 +9,7 @@ cd climate_modeling_seminar_handson
 # Schedule
 - The times shown are indicative and may be adjusted based on the progress during the event. Breaks will be taken as needed.
 | Time | Session | links |
-| ---- | ------- | ------------ | ----- |
+| ---- | ------- | ------------ |
 | 12:15 | Introduction | [Setup](01_setup/getting_started.md) |
 | 13:00 | Accessing data | [Assignments](02_access_data/README.md)
 | 14:00 | Processing data | ?? |
