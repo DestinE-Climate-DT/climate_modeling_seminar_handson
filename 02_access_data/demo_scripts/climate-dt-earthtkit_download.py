@@ -30,6 +30,9 @@ data = ekd.from_source(
     address = address
 )
 
+# Check contents
+data.to_fieldlist().ls()
+
 ## save to file
 data.to_target("file","earthkit_test_download.grib")
 
