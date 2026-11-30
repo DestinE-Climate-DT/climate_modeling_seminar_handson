@@ -7,7 +7,12 @@ git clone https://github.com/DestinE-Climate-DT/climate_modeling_seminar_handson
 cd climate_modeling_seminar_handson
 ```
 # Schedule
-...
+| Time | Session | Presenter(s) | links |
+| ---- | ------- | ------------ | ----- |
+| 12:15 | Introduction | Juha Tonttila | [Setup](01_setup/getting_started.md) |
+| ?? | Accessing data | ?? | [Assignments](02_access_data/README.md)
+| ?? | Processing data | ?? | ?? |
+| ?? | ?? | ?? | ?? |
 
 # Resources
 - Climate DT user guide: <https://platform.destine.eu/services/documents-and-api/doc/?service_name=climate-dt-user-guide>
