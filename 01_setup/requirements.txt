@@ -11,3 +11,5 @@ jupyter
 covjsonkit
 kaleido
 h3
+requests
+destinelab
