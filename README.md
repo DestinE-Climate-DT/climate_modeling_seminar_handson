@@ -11,9 +11,10 @@ cd climate_modeling_seminar_handson
 
 | Time | Session | links |
 | ---- | ------- | ----- |
-| 12:15 | Introduction | [Setup](01_setup/getting_started.md) |
-| 13:00 | Accessing data | [Assignments](02_access_data/README.md) |
-| 14:00 | Processing data | tbd |
+| 12:15 | Introduction | [01 Setup](01_setup) |
+| 13:00 | Accessing data | [02 Accessing](02_access_data) |
+| 14:00 | Break | -- |
+| 14:15 | Processing data | [03 Processing](03_processing_data) |
 
 # Resources
 - Climate DT user guide: <https://platform.destine.eu/services/documents-and-api/doc/?service_name=climate-dt-user-guide>
