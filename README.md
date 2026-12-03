@@ -18,6 +18,7 @@ cd climate_modeling_seminar_handson
 
 # Resources
 - Climate DT user guide: <https://platform.destine.eu/services/documents-and-api/doc/?service_name=climate-dt-user-guide>
+- Climate DT simulations: <https://data.destination-earth.eu/data-portfolio?category%5B0%5D=DestinE%20Climate%20DT%20-%20Generation%202&page=1>
 - Polytope examples repository: <https://github.com/destination-earth-digital-twins/polytope-examples>
 - Authentication: <https://github.com/destination-earth-digital-twins/polytope-examples/blob/main/desp-authentication.py>
 
