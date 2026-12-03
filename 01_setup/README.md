@@ -22,7 +22,7 @@ pip install -r requirements.txt
 wget https://raw.githubusercontent.com/destination-earth-digital-twins/polytope-examples/refs/heads/main/desp-authentication.py
 python3 desp-authentication.py
 ```
-#### The authentication token will be stored in:
+#### The authentication token will be stored and automatically discovered by Polytope in:
 ```shell
 ~/.polytopeapirc
 ```
