@@ -134,20 +134,6 @@ print("-" * 25)
 print(f"Full field points : {full_size:,}")
 print(f"Subset points     : {bbox_size:,}")
 
-if full_size > 0:
-    reduction = 100 * (1 - bbox_size / full_size)
-    print(f"Reduction         : {reduction:.1f}%")
-
-# ------------------------------------------------------------------
-# Show coordinates
-# ------------------------------------------------------------------
-
-print("\nFull field coordinates")
-print(ds_full.coords)
-
-print("\nBounding box coordinates")
-print(ds_bbox.coords)
-
 # ------------------------------------------------------------------
 # Basic statistics
 # ------------------------------------------------------------------

@@ -31,7 +31,8 @@ data = ekd.from_source(
 )
 
 # Check contents
-data.to_fieldlist().ls()
+print("\n Contents")
+print(data.to_fieldlist().ls())
 
 ## save to file
 data.to_target("file","earthkit_test_download.grib")

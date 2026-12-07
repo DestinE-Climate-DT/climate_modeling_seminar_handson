@@ -11,6 +11,8 @@ WILDFIRE_FWI_ID = "EO.FMI.DAT.DESTINE_CLIMATE_WILDFIRE_FWI"
 HYDROLAND_ID = "EO.UFZ.DAT.HYDROLAND"
 HYDROMET_ID = "EO.DWD.STAT.HYDROMET_EXTREMES"
 
+HDA_URL = "https://hda.data.destination-earth.eu/stac/v2/search"
+
 ## Some pre-fetched filenames to try out
 europe_clim = "1991_fwi_dailyclim_Europe.nc"
 fwi_daily = "1991_01_01_T12_00_fwi.nc"
@@ -40,7 +42,7 @@ def search_data(APP_ID, token):
     }
 
     # Notice: HDA is a different access interface vs polytope
-    product=requests.post("https://hda.data.destination-earth.eu/stac/v2/search",
+    product=requests.post(HDA_URL,
             json=BODY, headers=token)
 
     if(product.status_code!= 200):

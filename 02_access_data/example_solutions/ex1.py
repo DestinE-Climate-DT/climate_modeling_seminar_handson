@@ -58,7 +58,7 @@ data2 = get_data(request2)
 
 clen=40
 
-print("-"*clen)
+print(f"\n{'-'*clen}")
 print(f"Inspect contents: data.to_fieldlist().ls()\n{'-'*clen}")
 print(data.to_fieldlist().ls())
 

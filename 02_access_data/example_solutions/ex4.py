@@ -37,7 +37,7 @@ def getdata(varid):
 
     return data
 
-GETPARALLEL=False  ### Change here from serial to parallel ###
+GETPARALLEL=True  ### Change here from serial to parallel ###
 
 if GETPARALLEL:
     varlist = ["165","166","167","168"]

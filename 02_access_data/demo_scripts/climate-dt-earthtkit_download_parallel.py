@@ -45,7 +45,6 @@ def make_request(date):
         "time": "0000",
     }
 
-
 # ------------------------------------------------------------------
 # Retrieve one date
 # ------------------------------------------------------------------
@@ -59,7 +58,6 @@ def get_data(date):
         stream=False,
         address=ADDRESS,
     )
-
 
 # ------------------------------------------------------------------
 # Dates to retrieve
@@ -80,13 +78,24 @@ with cf.ThreadPoolExecutor(max_workers=4) as executor:
 
 handles = [f.result() for f in futures]
 
-print(f"Downloaded {len(handles)} fields")
+print(f" Downloaded {len(handles)} fields ")
+
+
+# ----------------------------------------------------------------------
+# Combine data objects directly (probably the way to go for most cases)
+# ----------------------------------------------------------------------
+
+print("\n Combine data objects directly")
+combined = ekd.concat(*handles)
+print("Contents of combined data")
+print(combined.to_fieldlist().ls())
 
 # ------------------------------------------------------------------
-# Convert to xarray
+# ** OR ** convert to xarray and combine
 # ------------------------------------------------------------------
 
-datasets = []
+print("\n Convert to xarray date by date")
+datasets_xr = []
 
 for i, handle in enumerate(handles):
 
@@ -96,40 +105,23 @@ for i, handle in enumerate(handles):
 
     print(ds)
 
-    datasets.append(ds)
-
-# ------------------------------------------------------------------
-# Combine all datasets
-# ------------------------------------------------------------------
+    datasets_xr.append(ds)
 
 print("\nCombining datasets...")
 
-try:
+combined_xr = xr.concat(
+                    datasets_xr,
+                    dim="time"
+                )
 
-    combined = xr.concat(
-        datasets,
-        dim="time"
-    )
-
-except Exception:
-
-    print(
-        "Automatic time concatenation failed."
-        " Falling back to merge."
-    )
-
-    combined = xr.merge(datasets)
-
-print(combined)
-
-# ------------------------------------------------------------------
-# Show variables
-# ------------------------------------------------------------------
+print(combined_xr)
 
 print("\nVariables:")
 
-for var in combined.data_vars:
+for var in combined_xr.data_vars:
     print("-", var)
+
+
 
 # ------------------------------------------------------------------
 # Save result
@@ -137,6 +129,7 @@ for var in combined.data_vars:
 
 output_file = "climate_dt_temperature_timeseries.nc"
 
-combined.to_netcdf(output_file)
-
+## xarray can be directly pushed to netcdf. From (Grib) data object can push to disk with 
+## data.to_target("file", <filename.grib>), or data.to_xarray().to_netcdf(...)
+combined_xr.to_netcdf(output_file)
 print(f"\nSaved: {output_file}")
